@@ -2,8 +2,9 @@
 <div align="center">
 
 # 👋 Hi, I'm Bhavy Sarvaiya
-
-### 🐍 Python Developer | 🤖 AI & Machine Learning Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Learner;Building+Projects+and+Learning+Every+Day" />
+</p>
 
 **Turning Data into Insights and Ideas into Intelligent Solutions.**
 
@@ -79,7 +80,9 @@ Personal portfolio website showcasing my skills and projects.
 - 🧠 Generative AI Exploration
 
 ---
+## 🐍 Contribution Activity
 
+![Snake animation](https://raw.githubusercontent.com/bhavysarvaiya/bhavysarvaiya/output/github-contribution-grid-snake-dark.svg)
 
 ## 🌐 Connect With Me
 
